@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Admin Portal</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link rel="stylesheet" href="../css/style.css">
+
+</head>
+
+<body class="student-page">
+
+    <!-- Navbar -->
+
+    <nav class="student-navbar">
+
+        <div class="logo">
+
+            <i class="fa-solid fa-user-shield"></i>
+
+            Admin Portal
+
+        </div>
+
+        <a href="../index.html">
+
+            Home
+
+        </a>
+
+    </nav>
+
+    <!-- Login Section -->
+
+    <section id="loginSection" class="student-container">
+
+        <div class="search-card">
+
+            <h2>Admin Login</h2>
+
+            <p>Login using your Firebase Authentication account.</p>
+
+            <input
+                id="email"
+                class="input-box"
+                type="email"
+                placeholder="Email Address">
+
+            <input
+                id="password"
+                class="input-box"
+                type="password"
+                placeholder="Password">
+
+            <button id="loginBtn" class="search-btn">
+
+                <i class="fa-solid fa-right-to-bracket"></i>
+
+                Login
+
+            </button>
+
+        </div>
+
+        <div class="details-card">
+
+            <h2 class="details-title">
+
+                Dynamic Seating Arrangement System
+
+            </h2>
+
+            <p>
+
+                This dashboard allows the administrator to:
+
+            </p>
+
+            <br>
+
+            <ul style="line-height:2">
+
+                <li>Manage Holidays</li>
+
+                <li>Manage Examination Schedule</li>
+
+                <li>View Today's Seating</li>
+
+                <li>Logout Securely</li>
+
+            </ul>
+
+        </div>
+
+    </section>
+
+    <!-- Dashboard -->
+
+    <section
+        id="dashboard"
+        class="classroom"
+        style="display:none;">
+
+        <h2>
+
+            Admin Dashboard
+
+        </h2>
+
+        <div class="feature-grid">
+            <div class="admin-card">
+
+    <h2>📄 Academic Calendar</h2>
+
+    <p>
+
+        Import Academic Calendar PDF
+
+    </p>
+
+    <a href="calendar.html">
+
+        Open
+
+    </a>
+
+</div>
+
+            <!-- Holidays -->
+
+            <div class="feature-card">
+
+                <i class="fa-solid fa-calendar-days"></i>
+
+                <h3>
+
+                    Holidays
+
+                </h3>
+
+                <p>
+
+                    Add or remove holiday dates.
+
+                </p>
+
+                <button
+    class="primary-btn"
+    onclick="location.href='holidays.html'">
+
+    Manage
+
+</button>
+
+            </div>
+
+            <!-- Exams -->
+
+            <div class="feature-card">
+
+                <i class="fa-solid fa-file-lines"></i>
+
+                <h3>
+
+                    Exam Schedule
+
+                </h3>
+
+                <p>
+
+                    Add or remove examination dates.
+
+                </p>
+
+                <button
+    class="primary-btn"
+    onclick="location.href='exams.html'">
+
+    Manage
+
+</button>
+
+            </div>
+
+            <!-- Today's Seating -->
+
+            <div class="feature-card">
+
+                <i class="fa-solid fa-eye"></i>
+
+                <h3>
+
+                    Today's Seating
+
+                </h3>
+
+                <p>
+
+                    View today's seating arrangement.
+
+                </p>
+
+                <button
+    class="primary-btn"
+    onclick="location.href='seating.html'">
+
+    View
+
+</button>
+
+            </div>
+
+            <!-- Logout -->
+
+            <div class="feature-card">
+
+                <i class="fa-solid fa-right-from-bracket"></i>
+
+                <h3>
+
+                    Logout
+
+                </h3>
+
+                <p>
+
+                    Logout from the administrator account.
+
+                </p>
+
+                <button
+                    id="logoutBtn"
+                    class="primary-btn">
+
+                    Logout
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Holiday Section -->
+
+    <section
+        id="holidaySection"
+        class="student-container"
+        style="display:none;">
+
+        <div class="search-card">
+
+            <h2>
+
+                Manage Holidays
+
+            </h2>
+
+            <input
+                id="holidayDate"
+                type="date"
+                class="input-box">
+
+            <button
+                id="addHolidayBtn"
+                class="search-btn">
+
+                Add Holiday
+
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- Exam Section -->
+
+    <section
+        id="examSection"
+        class="student-container"
+        style="display:none;">
+
+        <div class="search-card">
+
+            <h2>
+
+                Manage Examination Schedule
+
+            </h2>
+
+            <input
+                id="examDate"
+                type="date"
+                class="input-box">
+
+            <input
+                id="examName"
+                type="text"
+                class="input-box"
+                placeholder="Exam Name">
+
+            <button
+                id="addExamBtn"
+                class="search-btn">
+
+                Add Exam
+
+            </button>
+
+        </div>
+
+    </section>
+
+    <script type="module" src="admin.js"></script>
+
+</body>
+
+</html>

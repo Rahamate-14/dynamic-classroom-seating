@@ -1,0 +1,1840 @@
+/* ==========================================================
+   VISHNU WOMEN'S UNIVERSITY
+   Dynamic Seating Arrangement System
+========================================================== */
+
+:root{
+
+    --primary:#0B1F5C;
+    --secondary:#163C9B;
+    --accent:#F4C430;
+    --white:#ffffff;
+    --background:#F5F7FB;
+    --text:#2E2E2E;
+    --light:#EEF3FF;
+    --shadow:0 15px 35px rgba(0,0,0,.12);
+
+}
+
+*{
+
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+
+}
+
+html{
+
+    scroll-behavior:smooth;
+
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+    background:var(--background);
+    color:var(--text);
+    overflow-x:hidden;
+
+}
+
+/*================ NAVBAR =================*/
+
+.navbar{
+
+    width:100%;
+    height:80px;
+
+    background:var(--primary);
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:0 80px;
+
+    position:fixed;
+
+    top:0;
+
+    left:0;
+
+    z-index:1000;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.2);
+
+}
+
+.logo{
+
+    display:flex;
+    align-items:center;
+    gap:12px;
+
+    color:white;
+
+    font-size:24px;
+
+    font-weight:600;
+
+}
+
+.logo i{
+
+    color:var(--accent);
+
+}
+
+.navbar ul{
+
+    display:flex;
+
+    gap:35px;
+
+    list-style:none;
+
+}
+
+.navbar a{
+
+    color:white;
+
+    text-decoration:none;
+
+    font-weight:500;
+
+    transition:.3s;
+
+}
+
+.navbar a:hover{
+
+    color:var(--accent);
+
+}
+
+/*================ HERO =================*/
+
+.hero{
+
+    min-height:100vh;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    padding:120px 90px 70px;
+
+    background:
+
+    linear-gradient(135deg,#0B1F5C,#1A4BC4);
+
+    color:white;
+
+}
+
+.hero-left{
+
+    width:55%;
+
+}
+
+.hero-left h1{
+
+    font-size:55px;
+
+    line-height:1.2;
+
+    margin-bottom:20px;
+
+}
+
+.hero-left p{
+
+    font-size:20px;
+
+    margin-bottom:15px;
+
+}
+
+.hero-description{
+
+    opacity:.9;
+
+    line-height:1.8;
+
+    max-width:650px;
+
+}
+
+/*================ BUTTONS =================*/
+
+.hero-buttons{
+
+    margin-top:35px;
+
+    display:flex;
+
+    gap:20px;
+
+}
+
+button{
+
+    border:none;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+    font-family:'Poppins';
+
+}
+
+.primary-btn{
+
+    background:var(--accent);
+
+    color:var(--primary);
+
+    padding:15px 40px;
+
+    border-radius:10px;
+
+    font-size:17px;
+
+    font-weight:600;
+
+}
+
+.primary-btn:hover{
+
+    transform:translateY(-4px);
+
+}
+
+.secondary-btn{
+
+    background:white;
+
+    color:var(--primary);
+
+    padding:15px 40px;
+
+    border-radius:10px;
+
+    font-size:17px;
+
+    font-weight:600;
+
+}
+
+.secondary-btn:hover{
+
+    transform:translateY(-4px);
+
+}
+
+/*================ HERO IMAGE =================*/
+
+.hero-right{
+
+    width:40%;
+
+    display:flex;
+
+    justify-content:center;
+
+}
+
+.hero-right img{
+
+    width:95%;
+
+    animation:float 4s ease-in-out infinite;
+
+}
+
+@keyframes float{
+
+    0%{
+
+        transform:translateY(0px);
+
+    }
+
+    50%{
+
+        transform:translateY(-18px);
+
+    }
+
+    100%{
+
+        transform:translateY(0px);
+
+    }
+
+}
+
+/*================ ABOUT =================*/
+
+.about{
+
+    padding:90px 100px;
+
+    background:white;
+
+    text-align:center;
+
+}
+
+.about h2{
+
+    color:var(--primary);
+
+    font-size:38px;
+
+    margin-bottom:25px;
+
+}
+
+.about p{
+
+    max-width:950px;
+
+    margin:auto;
+
+    line-height:2;
+
+    font-size:18px;
+
+}
+
+/*================ FEATURES =================*/
+
+.features{
+
+    padding:90px;
+
+    background:#EEF3FF;
+
+}
+
+.features h2{
+
+    text-align:center;
+
+    color:var(--primary);
+
+    font-size:38px;
+
+    margin-bottom:60px;
+
+}
+
+.feature-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+
+    gap:35px;
+
+}
+
+.feature-card{
+
+    background:white;
+
+    border-radius:20px;
+
+    padding:40px;
+
+    text-align:center;
+
+    box-shadow:var(--shadow);
+
+    transition:.3s;
+
+}
+
+.feature-card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+.feature-card i{
+
+    font-size:55px;
+
+    color:var(--secondary);
+
+    margin-bottom:20px;
+
+}
+
+.feature-card h3{
+
+    color:var(--primary);
+
+    margin-bottom:15px;
+
+}
+
+.feature-card p{
+
+    line-height:1.8;
+
+}
+/*================ FOOTER =================*/
+
+footer{
+
+    background:var(--primary);
+
+    color:white;
+
+    text-align:center;
+
+    padding:35px;
+
+}
+
+footer p{
+
+    margin:8px 0;
+
+}
+
+/*================ CARD ANIMATION =================*/
+
+.feature-card::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+
+    left:-100%;
+
+    width:100%;
+
+    height:100%;
+
+    background:linear-gradient(
+        120deg,
+        transparent,
+        rgba(255,255,255,.35),
+        transparent
+    );
+
+    transition:.7s;
+
+}
+
+.feature-card{
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+.feature-card:hover::before{
+
+    left:100%;
+
+}
+
+/*================ BUTTON EFFECT =================*/
+
+.primary-btn,
+.secondary-btn{
+
+    box-shadow:0 12px 25px rgba(0,0,0,.18);
+
+}
+
+.primary-btn:hover{
+
+    background:#ffd54d;
+
+    box-shadow:0 18px 35px rgba(0,0,0,.22);
+
+}
+
+.secondary-btn:hover{
+
+    background:#f5f5f5;
+
+}
+
+/*================ SECTION TITLES =================*/
+
+section h2{
+
+    position:relative;
+
+}
+
+section h2::after{
+
+    content:"";
+
+    width:80px;
+
+    height:5px;
+
+    background:var(--accent);
+
+    display:block;
+
+    margin:12px auto;
+
+    border-radius:10px;
+
+}
+
+/*================ SCROLLBAR =================*/
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#e9edf8;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:var(--secondary);
+
+    border-radius:20px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:var(--primary);
+
+}
+
+/*================ RESPONSIVE =================*/
+
+@media(max-width:1200px){
+
+.hero{
+
+    padding:120px 60px;
+
+}
+
+.hero-left h1{
+
+    font-size:46px;
+
+}
+
+.hero-left p{
+
+    font-size:18px;
+
+}
+
+}
+
+@media(max-width:992px){
+
+.navbar{
+
+    padding:0 30px;
+
+}
+
+.logo{
+
+    font-size:20px;
+
+}
+
+.navbar ul{
+
+    gap:18px;
+
+}
+
+.hero{
+
+    flex-direction:column-reverse;
+
+    text-align:center;
+
+    padding-top:120px;
+
+}
+
+.hero-left{
+
+    width:100%;
+
+}
+
+.hero-right{
+
+    width:90%;
+
+    margin-bottom:40px;
+
+}
+
+.hero-right img{
+
+    width:70%;
+
+}
+
+.hero-buttons{
+
+    justify-content:center;
+
+}
+
+.about{
+
+    padding:70px 40px;
+
+}
+
+.features{
+
+    padding:70px 40px;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.navbar{
+
+    height:auto;
+
+    flex-direction:column;
+
+    padding:20px;
+
+}
+
+.navbar ul{
+
+    margin-top:15px;
+
+    flex-wrap:wrap;
+
+    justify-content:center;
+
+}
+
+.hero{
+
+    padding:170px 25px 60px;
+
+}
+
+.hero-left h1{
+
+    font-size:34px;
+
+}
+
+.hero-left p{
+
+    font-size:16px;
+
+}
+
+.hero-description{
+
+    line-height:1.7;
+
+}
+
+.hero-buttons{
+
+    flex-direction:column;
+
+    align-items:center;
+
+}
+
+.primary-btn,
+.secondary-btn{
+
+    width:230px;
+
+}
+
+.hero-right img{
+
+    width:95%;
+
+}
+
+.about h2,
+.features h2{
+
+    font-size:30px;
+
+}
+
+.about p{
+
+    font-size:16px;
+
+}
+
+.feature-card{
+
+    padding:30px;
+
+}
+
+}
+
+@media(max-width:480px){
+
+.logo{
+
+    font-size:18px;
+
+}
+
+.hero-left h1{
+
+    font-size:28px;
+
+}
+
+.hero-left p{
+
+    font-size:15px;
+
+}
+
+.about{
+
+    padding:60px 20px;
+
+}
+
+.features{
+
+    padding:60px 20px;
+
+}
+
+.feature-card{
+
+    padding:25px;
+
+}
+
+.feature-card i{
+
+    font-size:45px;
+
+}
+
+}
+
+/*================ FADE-IN ANIMATION =================*/
+
+.hero-left,
+.hero-right,
+.about,
+.features,
+.feature-card{
+
+    animation:fadeUp .9s ease;
+
+}
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(40px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+/* ===========================================
+   STUDENT PORTAL
+=========================================== */
+
+.student-page{
+    background:#f4f7fc;
+    min-height:100vh;
+}
+
+.student-navbar{
+    background:#0B1F5C;
+    color:#fff;
+    height:75px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:0 50px;
+    box-shadow:0 5px 20px rgba(0,0,0,.15);
+}
+
+.student-navbar .logo{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    font-size:22px;
+    font-weight:600;
+}
+
+.student-navbar a{
+    color:white;
+    text-decoration:none;
+    font-weight:500;
+}
+
+.student-container{
+
+    width:92%;
+    max-width:1350px;
+
+    margin:40px auto;
+
+    display:grid;
+
+    grid-template-columns:350px 1fr;
+
+    gap:30px;
+
+}
+
+/* Search Card */
+
+.search-card{
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:18px;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.08);
+
+}
+
+.search-card h2{
+
+    color:#0B1F5C;
+
+    margin-bottom:10px;
+
+}
+
+.search-card p{
+
+    color:#666;
+
+    margin-bottom:25px;
+
+}
+
+.input-box{
+
+    width:100%;
+
+    padding:15px;
+
+    border:1px solid #ddd;
+
+    border-radius:10px;
+
+    font-size:16px;
+
+    margin-bottom:20px;
+
+    outline:none;
+
+}
+
+.input-box:focus{
+
+    border-color:#0B1F5C;
+
+}
+
+.search-btn{
+
+    width:100%;
+
+    padding:15px;
+
+    border:none;
+
+    background:#F4C430;
+
+    color:#0B1F5C;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.search-btn:hover{
+
+    transform:translateY(-3px);
+
+}
+
+/* Details */
+
+.details-card{
+
+    background:white;
+
+    border-radius:18px;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.08);
+
+    padding:30px;
+
+}
+
+.details-title{
+
+    color:#0B1F5C;
+
+    margin-bottom:25px;
+
+}
+
+.details-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:20px;
+
+}
+
+.info-box{
+
+    background:#EEF3FF;
+
+    padding:18px;
+
+    border-radius:12px;
+
+}
+
+.info-box span{
+
+    display:block;
+
+    color:#666;
+
+    font-size:14px;
+
+}
+
+.info-box h3{
+
+    margin-top:8px;
+
+    color:#0B1F5C;
+
+}
+
+/* Classroom */
+
+.classroom{
+
+    width:92%;
+
+    max-width:1350px;
+
+    margin:40px auto;
+
+    background:white;
+
+    border-radius:20px;
+
+    padding:35px;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.08);
+
+}
+
+.classroom h2{
+
+    text-align:center;
+
+    color:#0B1F5C;
+
+    margin-bottom:25px;
+
+}
+
+.teacher{
+
+    width:250px;
+
+    margin:0 auto 35px;
+
+    background:#0B1F5C;
+
+    color:white;
+
+    text-align:center;
+
+    padding:12px;
+
+    border-radius:10px;
+
+    font-weight:600;
+
+}
+
+/* Classroom Grid */
+
+#classroomGrid{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:30px;
+
+}
+
+/* Bench */
+
+.bench{
+
+    background:linear-gradient(145deg,#d8a45d,#b97d36);
+
+    border-radius:18px;
+
+    padding:18px;
+
+    box-shadow:0 10px 20px rgba(0,0,0,.15);
+
+    transition:.3s;
+
+}
+
+.bench:hover{
+
+    transform:translateY(-5px);
+
+}
+
+.bench-title{
+
+    text-align:center;
+
+    color:#0B1F5C;
+
+    font-weight:600;
+
+    margin-bottom:18px;
+
+}
+
+/* Seats */
+
+.seat{
+
+    flex:1;
+
+    background:white;
+
+    border-radius:10px;
+
+    padding:12px;
+
+    text-align:center;
+
+    font-size:18px;
+
+    font-weight:600;
+
+    border:2px solid transparent;
+
+    transition:.3s;
+
+}
+
+.highlight{
+
+    background:#F4C430;
+
+    color:#0B1F5C;
+
+    font-weight:bold;
+
+    border:none;
+
+}
+
+/* Responsive */
+
+@media(max-width:1000px){
+
+.student-container{
+
+grid-template-columns:1fr;
+
+}
+
+#classroomGrid{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+}
+
+@media(max-width:700px){
+
+.student-navbar{
+
+padding:20px;
+
+flex-direction:column;
+
+height:auto;
+
+gap:15px;
+
+}
+
+#classroomGrid{
+
+grid-template-columns:1fr;
+
+}
+
+.details-grid{
+
+grid-template-columns:1fr;
+
+}
+
+}
+/*==================================================
+            STUDENT PORTAL
+==================================================*/
+
+.student-body{
+
+    background:#EEF3FF;
+    min-height:100vh;
+    font-family:'Poppins',sans-serif;
+
+}
+
+/*============== NAVBAR ==============*/
+
+.student-navbar{
+
+    width:100%;
+    height:75px;
+
+    background:#0B1F5C;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:0 60px;
+
+    color:white;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.15);
+
+}
+
+.student-logo{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+    font-size:22px;
+
+    font-weight:600;
+
+}
+
+.student-logo i{
+
+    color:#F4C430;
+
+}
+
+.student-navbar a{
+
+    color:white;
+
+    text-decoration:none;
+
+    font-weight:500;
+
+}
+
+.student-navbar a:hover{
+
+    color:#F4C430;
+
+}
+
+/*============== HEADER ==============*/
+
+.student-header{
+
+    text-align:center;
+
+    padding:40px 20px;
+
+}
+
+.student-header h1{
+
+    color:#0B1F5C;
+
+    font-size:42px;
+
+    margin-bottom:10px;
+
+}
+
+.student-header p{
+
+    color:#666;
+
+    font-size:18px;
+
+}
+
+/*============== TOP SECTION ==============*/
+
+.student-top{
+
+    width:92%;
+
+    max-width:1400px;
+
+    margin:auto;
+
+    display:grid;
+
+    grid-template-columns:340px 1fr;
+
+    gap:30px;
+
+}
+
+/*============== SEARCH CARD ==============*/
+
+.search-panel{
+
+    background:white;
+
+    border-radius:20px;
+
+    padding:35px;
+
+    box-shadow:0 12px 30px rgba(0,0,0,.10);
+
+}
+
+.search-panel h2{
+
+    color:#0B1F5C;
+
+    margin-bottom:25px;
+
+}
+
+.search-box{
+
+    display:flex;
+
+    align-items:center;
+
+    border:2px solid #d8e3ff;
+
+    border-radius:12px;
+
+    overflow:hidden;
+
+    margin-bottom:25px;
+
+}
+
+.search-box i{
+
+    width:60px;
+
+    text-align:center;
+
+    color:#0B1F5C;
+
+}
+
+.search-box input{
+
+    width:100%;
+
+    border:none;
+
+    outline:none;
+
+    padding:15px;
+
+    font-size:16px;
+
+    font-family:'Poppins';
+
+}
+
+.search-panel button{
+
+    width:100%;
+
+    padding:15px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:#F4C430;
+
+    color:#0B1F5C;
+
+    font-weight:600;
+
+    font-size:16px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.search-panel button:hover{
+
+    transform:translateY(-4px);
+
+}
+
+/*============== PROFILE PANEL ==============*/
+
+.profile-panel{
+
+    background:white;
+
+    border-radius:20px;
+
+    padding:35px;
+
+    box-shadow:0 12px 30px rgba(0,0,0,.10);
+
+}
+
+.profile-panel h2{
+
+    color:#0B1F5C;
+
+    margin-bottom:25px;
+
+}
+
+.profile-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:20px;
+
+}
+
+.info-card{
+
+    background:#EEF3FF;
+
+    border-radius:15px;
+
+    padding:22px;
+
+}
+
+.info-card span{
+
+    color:#777;
+
+    font-size:14px;
+
+}
+
+.info-card h3{
+
+    color:#0B1F5C;
+
+    margin-top:8px;
+
+}
+
+/*============== CLASSROOM ==============*/
+
+.classroom-section{
+
+    width:92%;
+
+    max-width:1400px;
+
+    margin:45px auto;
+
+    background:white;
+
+    border-radius:22px;
+
+    padding:35px;
+
+    box-shadow:0 12px 30px rgba(0,0,0,.10);
+
+}
+
+.classroom-section h2{
+
+    text-align:center;
+
+    color:#0B1F5C;
+
+    margin-bottom:35px;
+
+}
+
+.teacher-desk{
+
+    width:280px;
+
+    margin:0 auto 45px;
+
+    background:#0B1F5C;
+
+    color:white;
+
+    text-align:center;
+
+    padding:14px;
+
+    border-radius:12px;
+
+    font-size:18px;
+
+    font-weight:600;
+
+}
+/*============== CLASSROOM GRID ==============*/
+
+.classroom-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:30px;
+
+}
+
+/*============== BENCH ==============*/
+
+.bench{
+
+    background:linear-gradient(145deg,#d8a45d,#b97d36);
+
+    border-radius:18px;
+
+    padding:18px;
+
+    box-shadow:0 10px 20px rgba(0,0,0,.15);
+
+    transition:.3s;
+
+}
+.bench-seats{
+
+    display:flex;
+
+    gap:12px;
+
+    justify-content:space-between;
+
+    margin-top:15px;
+
+}
+
+.seat{
+
+    flex:1;
+
+    background:white;
+
+    border-radius:10px;
+
+    padding:12px;
+
+    text-align:center;
+
+    font-weight:600;
+
+    font-size:18px;
+
+    border:2px solid transparent;
+
+    transition:.3s;
+
+}
+
+.seat:hover{
+
+    border-color:#0B1F5C;
+
+    transform:scale(1.05);
+
+}
+.bench:hover{
+
+    transform:translateY(-6px);
+
+    box-shadow:0 18px 30px rgba(0,0,0,.2);
+
+}
+
+.bench-title{
+
+    text-align:center;
+
+    color:white;
+
+    font-size:18px;
+
+    font-weight:600;
+
+    margin-bottom:18px;
+
+    letter-spacing:1px;
+
+}
+
+/*============== SEATS ==============*/
+
+.seat{
+
+    background:white;
+
+    border-radius:10px;
+
+    padding:12px;
+
+    margin:10px 0;
+
+    text-align:center;
+
+    font-size:15px;
+
+    font-weight:500;
+
+    border:2px solid transparent;
+
+    transition:.3s;
+
+}
+
+.seat:hover{
+
+    border-color:#0B1F5C;
+
+    transform:scale(1.03);
+
+}
+
+/*============== MY SEAT ==============*/
+
+.highlight{
+
+    background:#F4C430;
+
+    color:#0B1F5C;
+
+    font-weight:700;
+
+    border:2px solid #0B1F5C;
+
+    animation:pulse 1.5s infinite;
+
+}
+
+@keyframes pulse{
+
+    0%{
+
+        box-shadow:0 0 0 0 rgba(244,196,48,.6);
+
+    }
+
+    70%{
+
+        box-shadow:0 0 0 12px rgba(244,196,48,0);
+
+    }
+
+    100%{
+
+        box-shadow:0 0 0 0 rgba(244,196,48,0);
+
+    }
+
+}
+
+/*============== EMPTY SEAT ==============*/
+
+.empty{
+
+    background:#ececec;
+
+    color:#999;
+
+}
+
+/*============== ANIMATION ==============*/
+
+.search-panel,
+.profile-panel,
+.classroom-section{
+
+    animation:fadeUp .8s ease;
+
+}
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(40px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/*============== RESPONSIVE ==============*/
+
+@media(max-width:1100px){
+
+.student-top{
+
+grid-template-columns:1fr;
+
+}
+
+.profile-grid{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+.classroom-grid{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+}
+
+@media(max-width:768px){
+
+.student-navbar{
+
+padding:20px;
+
+height:auto;
+
+flex-direction:column;
+
+gap:15px;
+
+}
+
+.student-header h1{
+
+font-size:32px;
+
+}
+
+.student-header p{
+
+font-size:16px;
+
+}
+
+.profile-grid{
+
+grid-template-columns:1fr;
+
+}
+
+.classroom-grid{
+
+grid-template-columns:1fr;
+
+}
+
+.teacher-desk{
+
+width:220px;
+
+}
+
+.search-panel,
+.profile-panel,
+.classroom-section{
+
+padding:25px;
+
+}
+
+}
+
+@media(max-width:480px){
+
+.student-navbar{
+
+padding:15px;
+
+}
+
+.student-logo{
+
+font-size:18px;
+
+}
+
+.student-header h1{
+
+font-size:28px;
+
+}
+
+.student-header p{
+
+font-size:15px;
+
+}
+
+.search-panel h2,
+
+.profile-panel h2,
+
+.classroom-section h2{
+
+font-size:22px;
+
+}
+
+.info-card{
+
+padding:18px;
+
+}
+
+.seat{
+
+font-size:14px;
+
+padding:10px;
+
+}
+
+}
+
+/*============== SCROLLBAR ==============*/
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#0B1F5C;
+
+    border-radius:20px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#e9eefc;
+
+}
+.bench-seats{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    gap:12px;
+
+}

@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Additional Holidays</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link rel="stylesheet" href="../css/style.css">
+
+</head>
+
+<body class="student-page">
+
+    <!-- Navbar -->
+
+    <nav class="student-navbar">
+
+        <div class="logo">
+
+            <i class="fa-solid fa-calendar-days"></i>
+
+            Additional Holidays
+
+        </div>
+
+        <a href="admin.html">
+
+            Dashboard
+
+        </a>
+
+    </nav>
+
+    <!-- Add Holiday -->
+
+    <section class="student-container">
+
+        <div class="search-card">
+
+            <h2>
+
+                Add Additional Holiday
+
+            </h2>
+
+            <input
+                id="holidayName"
+                class="input-box"
+                type="text"
+                placeholder="Holiday Name">
+
+            <input
+                id="holidayDate"
+                class="input-box"
+                type="date">
+
+            <button
+                id="addHolidayBtn"
+                class="search-btn">
+
+                <i class="fa-solid fa-plus"></i>
+
+                Add Holiday
+
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- Holiday List -->
+
+    <section class="student-container">
+
+        <div class="details-card">
+
+            <h2 class="details-title">
+
+                Holiday List
+
+            </h2>
+
+            <table class="holiday-table">
+
+                <thead>
+
+                    <tr>
+
+                        <th>Holiday Name</th>
+
+                        <th>Date</th>
+
+                        <th>Action</th>
+
+                    </tr>
+
+                </thead>
+
+                <tbody id="holidayTableBody">
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </section>
+
+    <script type="module" src="holidays.js"></script>
+
+</body>
+
+</html>

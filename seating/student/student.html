@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Portal</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link rel="stylesheet" href="../css/style.css">
+
+</head>
+
+<body class="student-body">
+
+    <!-- ================= NAVBAR ================= -->
+
+    <nav class="student-navbar">
+
+        <div class="student-logo">
+
+            <i class="fa-solid fa-graduation-cap"></i>
+
+            Dynamic Seating Arrangement
+
+        </div>
+
+        <a href="../index.html">
+
+            <i class="fa-solid fa-house"></i>
+
+            Home
+
+        </a>
+
+    </nav>
+
+    <!-- ================= HEADER ================= -->
+
+    <section class="student-header">
+
+        <h1>
+
+            Student Portal
+
+        </h1>
+
+        <p>
+
+            Enter your Registration Number to view today's seating arrangement.
+
+        </p>
+
+    </section>
+
+    <!-- ================= TOP CARDS ================= -->
+
+    <section class="student-top">
+
+        <!-- Search -->
+
+        <div class="search-panel">
+
+            <h2>
+
+                Find My Seat
+
+            </h2>
+
+            <div class="search-box">
+
+                <i class="fa-solid fa-id-card"></i>
+
+                <input
+                    id="regNo"
+                    type="text"
+                    placeholder="24B01A0501">
+
+            </div>
+
+            <button id="searchBtn">
+
+                <i class="fa-solid fa-magnifying-glass"></i>
+
+                Search
+
+            </button>
+
+        </div>
+
+        <!-- Student Details -->
+
+        <div class="profile-panel">
+
+            <h2>
+
+                Student Details
+
+            </h2>
+
+            <div class="profile-grid">
+
+                <div class="info-card">
+
+                    <span>Name</span>
+
+                    <h3 id="studentName">--</h3>
+
+                </div>
+
+                <div class="info-card">
+
+                    <span>Registration No</span>
+
+                    <h3 id="studentReg">--</h3>
+
+                </div>
+
+                <div class="info-card">
+
+                    <span>Section</span>
+
+                    <h3 id="studentSection">--</h3>
+
+                </div>
+
+                <div class="info-card">
+
+                    <span>Bench</span>
+
+                    <h3 id="benchNo">--</h3>
+
+                </div>
+
+                <div class="info-card">
+
+                    <span>Seat</span>
+
+                    <h3 id="seatNo">--</h3>
+
+                </div>
+
+                <div class="info-card">
+
+                    <span>Date</span>
+
+                    <h3 id="currentDate">--</h3>
+
+                </div>
+                <div class="info-card benchmates-card">
+
+    <span>Bench Mates</span>
+
+    <h3 id="mate1">--</h3>
+    <h3 id="mate2">--</h3>
+    <h3 id="mate3">--</h3>
+
+</div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= CLASSROOM ================= -->
+
+    <section class="classroom-section">
+
+        <h2>
+
+            Today's Classroom Seating
+
+        </h2>
+
+        <div class="teacher-desk">
+
+            <i class="fa-solid fa-chalkboard-user"></i>
+
+            Teacher
+
+        </div>
+
+        <div id="classroomGrid" class="classroom-grid">
+
+            <!-- Generated using JavaScript -->
+
+        </div>
+
+    </section>
+
+    <script type="module" src="student.js"></script>
+
+</body>
+
+</html>

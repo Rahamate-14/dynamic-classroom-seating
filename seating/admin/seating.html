@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Today's Seating</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+
+    <link rel="preconnect"
+        href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body class="student-page">
+
+    <nav class="student-navbar">
+
+        <div class="logo">
+
+            <i class="fa-solid fa-chair"></i>
+
+            Today's Seating
+
+        </div>
+
+        <a href="admin.html">
+
+            Dashboard
+
+        </a>
+
+    </nav>
+
+    <section class="student-container">
+
+        <h2 style="text-align:center; margin-bottom:30px;">
+
+            Classroom Seating
+
+        </h2>
+
+        <div class="search-card">
+
+    <h2>Select Section</h2>
+
+    <select id="sectionSelect" class="input-box">
+
+        <option value="CSEA">CSE-A</option>
+
+        <option value="CSEB">CSE-B</option>
+
+        <option value="CSEC">CSE-C</option>
+
+    </select>
+
+</div>
+        <div
+            id="classroom"
+            class="classroom-grid">
+
+        </div>
+
+    </section>
+
+    <script type="module" src="seating.js"></script>
+
+</body>
+
+</html>

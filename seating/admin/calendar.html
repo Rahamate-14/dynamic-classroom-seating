@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Academic Calendar</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link rel="stylesheet" href="../css/style.css">
+
+</head>
+
+<body class="student-page">
+
+    <nav class="student-navbar">
+
+        <div class="logo">
+            <i class="fa-solid fa-calendar-days"></i>
+            Academic Calendar
+        </div>
+
+        <a href="admin.html">Dashboard</a>
+
+    </nav>
+
+    <section class="student-container">
+
+        <!-- HOLIDAYS -->
+
+        <div class="search-card">
+
+            <h2>Holidays</h2>
+
+            <input
+                id="holidayTitle"
+                class="input-box"
+                type="text"
+                placeholder="Holiday Name">
+
+            <br><br>
+
+            <label>From</label>
+
+            <input
+                id="holidayFrom"
+                class="input-box"
+                type="date">
+
+            <br><br>
+
+            <label>To</label>
+
+            <input
+                id="holidayTo"
+                class="input-box"
+                type="date">
+
+            <br><br>
+
+            <button
+                id="holidayBtn"
+                class="search-btn">
+
+                Add Holiday
+
+            </button>
+
+        </div>
+
+        <!-- EXAMS -->
+
+        <div class="search-card">
+
+            <h2>Exams</h2>
+
+            <input
+                id="examTitle"
+                class="input-box"
+                type="text"
+                placeholder="Exam Name">
+
+            <br><br>
+
+            <label>From</label>
+
+            <input
+                id="examFrom"
+                class="input-box"
+                type="date">
+
+            <br><br>
+
+            <label>To</label>
+
+            <input
+                id="examTo"
+                class="input-box"
+                type="date">
+
+            <br><br>
+
+            <button
+                id="examBtn"
+                class="search-btn">
+
+                Add Exam
+
+            </button>
+
+        </div>
+
+        <!-- EVENTS -->
+
+        <div class="search-card">
+
+            <h2>Academic Events</h2>
+
+            <input
+                id="eventTitle"
+                class="input-box"
+                type="text"
+                placeholder="Event Name">
+
+            <br><br>
+
+            <input
+                id="eventDate"
+                class="input-box"
+                type="date">
+
+            <br><br>
+
+            <button
+                id="eventBtn"
+                class="search-btn">
+
+                Add Event
+
+            </button>
+
+        </div>
+
+    </section>
+
+    <section class="student-container">
+
+        <div class="details-card">
+
+            <h2>Saved Calendar Data</h2>
+
+            <div id="calendarList"></div>
+
+        </div>
+
+    </section>
+
+    <script type="module" src="calendar.js"></script>
+
+</body>
+
+</html>
